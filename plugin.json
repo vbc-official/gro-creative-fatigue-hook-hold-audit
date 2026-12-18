@@ -1,0 +1,17 @@
+{
+  "name": "gro-creative-fatigue-hook-hold-audit",
+  "displayName": "Auditing Hook Rate, Hold Rate, and Frequency to Fix Creative Fatigue (Kiểm tra Hook Rate, Hold Rate và tần suất để xử lý bão hòa quảng cáo)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-creative-fatigue-hook-hold-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Hook Rate, Hold Rate, and Frequency to Fix Creative Fatigue | Kiểm tra Hook Rate, Hold Rate và tần suất để xử lý bão hòa quảng cáo - Chẩn đoán tình trạng mỏi quảng cáo",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-creative-fatigue-hook-hold-audit (Kiểm tra Hook Rate, Hold Rate và tần suất để xử lý bão hòa quảng cáo) to my current task",
+    "Validate inputs and checklist for gro-creative-fatigue-hook-hold-audit"
+  ]
+}
